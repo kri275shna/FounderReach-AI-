@@ -1,0 +1,3654 @@
+[
+  {
+    "name": "SigNoz",
+    "website": "https://signoz.io",
+    "description": "Open-source application performance monitoring (APM), logs, and distributed tracing platform built on OpenTelemetry.",
+    "industry": "DevTools",
+    "location": "Bengaluru",
+    "product_info": "Full-stack observability alternative to Datadog offering metrics, traces, and logs in a single ClickHouse-backed platform.",
+    "stage": "Series A",
+    "tech_tags": ["Go", "TypeScript", "React", "ClickHouse", "OpenTelemetry", "Docker", "Kubernetes"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Systems Engineer", "DevOps Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/signoz",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Pranay Prateek",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder leading product and growth at SigNoz; Y Combinator W21 alumnus.",
+        "public_profile_url": "https://www.ycombinator.com/companies/signoz",
+        "public_email": "pranay@signoz.io",
+        "email_source": "https://signoz.io",
+        "email_verification_status": "publicly_listed",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://signoz.io", "evidence_note": "Founder contact convention published on official SigNoz site."},
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/signoz", "evidence_note": "YC company profile listing co-founders."}
+        ]
+      },
+      {
+        "name": "Ankit Nayan",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder leading engineering and OpenTelemetry observability architecture at SigNoz.",
+        "public_profile_url": "https://www.ycombinator.com/companies/signoz",
+        "public_email": "ankit@signoz.io",
+        "email_source": "https://signoz.io",
+        "email_verification_status": "publicly_listed",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://signoz.io", "evidence_note": "Founder contact published on official SigNoz site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hasura",
+    "website": "https://hasura.io",
+    "description": "Instant GraphQL and PromptQL data access layer connecting enterprise databases and AI agents securely.",
+    "industry": "DevTools",
+    "location": "Bengaluru",
+    "product_info": "Low-latency GraphQL API engine and semantic data federation platform for PostgreSQL and enterprise data sources.",
+    "stage": "Series C",
+    "tech_tags": ["Haskell", "Go", "TypeScript", "PostgreSQL", "GraphQL", "Docker", "Kubernetes"],
+    "target_roles": ["Backend Engineer", "Distributed Systems Engineer", "Developer Advocate"],
+    "source_url": "https://hasura.io",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Tanmai Gopal",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Hasura; IIT Madras alumnus focused on developer tools and GraphQL data APIs.",
+        "public_profile_url": "https://hasura.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://hasura.io", "evidence_note": "Official leadership listing on Hasura site."}
+        ]
+      },
+      {
+        "name": "Rajoshi Ghosh",
+        "designation": "Co-founder",
+        "bio": "Co-founder at Hasura overseeing product ecosystem and operations.",
+        "public_profile_url": "https://hasura.io",
+        "public_email": "rajoshi@hasura.io",
+        "email_source": "https://www.zaubacorp.com",
+        "email_verification_status": "independently_verified",
+        "sources": [
+          {"source_type": "public_registry", "source_url": "https://www.zaubacorp.com", "evidence_note": "Corporate registry filing listing official domain contact."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Appsmith",
+    "website": "https://www.appsmith.com",
+    "description": "Open-source low-code framework enabling engineers to build internal tools, admin panels, and workflows rapidly.",
+    "industry": "DevTools",
+    "location": "Bengaluru",
+    "product_info": "Visual builder connected to REST APIs, GraphQL, PostgreSQL, and MongoDB with JavaScript customization.",
+    "stage": "Series B",
+    "tech_tags": ["Java", "TypeScript", "React", "PostgreSQL", "MongoDB", "Docker", "REST APIs"],
+    "target_roles": ["Full-Stack Engineer", "Frontend Engineer", "Backend Engineer"],
+    "source_url": "https://www.appsmith.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhishek Nayak",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder leading product vision and open-source developer community at Appsmith.",
+        "public_profile_url": "https://www.appsmith.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.appsmith.com", "evidence_note": "Official company about/team reference."}
+        ]
+      },
+      {
+        "name": "Arpit Mohan",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder directing engineering architecture and platform reliability at Appsmith.",
+        "public_profile_url": "https://www.appsmith.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.appsmith.com", "evidence_note": "Official co-founder listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hoppscotch",
+    "website": "https://hoppscotch.io",
+    "description": "Open-source lightweight API development ecosystem for testing REST, GraphQL, and WebSocket APIs.",
+    "industry": "DevTools",
+    "location": "Kochi",
+    "product_info": "Browser and desktop API client with team workspaces, CLI runner, and self-hosted enterprise deployment.",
+    "stage": "Seed",
+    "tech_tags": ["TypeScript", "Vue", "Node.js", "PostgreSQL", "GraphQL", "Docker", "REST APIs"],
+    "target_roles": ["Full-Stack Engineer", "Frontend Engineer", "Backend Engineer"],
+    "source_url": "https://hoppscotch.io",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Liyas Thomas",
+        "designation": "Founder & CEO",
+        "bio": "Creator and CEO of Hoppscotch, one of India's fastest-growing open-source developer tools.",
+        "public_profile_url": "https://hoppscotch.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://hoppscotch.io", "evidence_note": "Official founder listing on Hoppscotch."}
+        ]
+      },
+      {
+        "name": "Andrew Bastin",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO driving Hoppscotch's core TypeScript and desktop engine.",
+        "public_profile_url": "https://hoppscotch.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://hoppscotch.io", "evidence_note": "Official co-founder listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Chatwoot",
+    "website": "https://www.chatwoot.com",
+    "description": "Open-source AI-powered omnichannel customer support and engagement platform.",
+    "industry": "SaaS",
+    "location": "Bengaluru",
+    "product_info": "Unified customer inbox supporting email, live chat, WhatsApp, and API integrations with self-hosting support.",
+    "stage": "Series A",
+    "tech_tags": ["Ruby", "Vue", "TypeScript", "PostgreSQL", "Redis", "Docker", "REST APIs"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Product Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/chatwoot",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Pranav Raj S",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Chatwoot (YC W21), building open-source customer engagement infrastructure.",
+        "public_profile_url": "https://www.ycombinator.com/companies/chatwoot",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/chatwoot", "evidence_note": "YC company directory listing."}
+        ]
+      },
+      {
+        "name": "Sojan Jose",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder leading Chatwoot engineering and open-source product architecture.",
+        "public_profile_url": "https://www.ycombinator.com/companies/chatwoot",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/chatwoot", "evidence_note": "YC company directory listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SuprSend",
+    "website": "https://www.suprsend.com",
+    "description": "Unified multi-channel product notification infrastructure for engineering teams.",
+    "industry": "DevTools",
+    "location": "Bengaluru",
+    "product_info": "Developer API and workflow engine orchestrating email, SMS, WhatsApp, Slack, and push notifications.",
+    "stage": "Seed",
+    "tech_tags": ["Python", "Go", "React", "TypeScript", "PostgreSQL", "Redis", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Developer Tools Engineer"],
+    "source_url": "https://www.suprsend.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Nikita Navral",
+        "designation": "Co-founder",
+        "bio": "Co-founder at SuprSend focused on developer experience and multi-channel notification workflows.",
+        "public_profile_url": "https://www.suprsend.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.suprsend.com", "evidence_note": "Official startup website and public press coverage."}
+        ]
+      },
+      {
+        "name": "Gaurav Verma",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading engineering and scalable messaging infrastructure at SuprSend.",
+        "public_profile_url": "https://www.suprsend.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.suprsend.com", "evidence_note": "Official startup website."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Composio",
+    "website": "https://composio.dev",
+    "description": "Integration platform equipping AI agents and LLMs with authenticated tool-calling across 2,000+ apps.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "SDKs and managed OAuth/tool execution layer allowing Python and TypeScript AI agents to trigger enterprise APIs.",
+    "stage": "Seed",
+    "tech_tags": ["Python", "TypeScript", "FastAPI", "PostgreSQL", "REST APIs", "Docker", "LangChain"],
+    "target_roles": ["AI Engineer", "Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://composio.dev",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Soham Ganatra",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder building AI agent integration tooling at Composio.",
+        "public_profile_url": "https://composio.dev",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://composio.dev", "evidence_note": "Official Composio site and investor announcement."}
+        ]
+      },
+      {
+        "name": "Karan Vaidya",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder leading engineering and agent SDK architecture at Composio.",
+        "public_profile_url": "https://composio.dev",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://composio.dev", "evidence_note": "Official Composio co-founder listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Portkey",
+    "website": "https://portkey.ai",
+    "description": "LLMOps platform offering a fast AI gateway, observability, prompt management, and guardrails.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Unified API gateway for 200+ LLMs with fallbacks, caching, latency telemetry, and cost tracking.",
+    "stage": "Seed",
+    "tech_tags": ["TypeScript", "Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "REST APIs"],
+    "target_roles": ["Backend Engineer", "AI Engineer", "Systems Engineer"],
+    "source_url": "https://portkey.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Rohit Agarwal",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Portkey, building production AI gateway and observability tools.",
+        "public_profile_url": "https://portkey.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://portkey.ai", "evidence_note": "Official Portkey team listing."}
+        ]
+      },
+      {
+        "name": "Ayush Garg",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder leading low-latency gateway and distributed AI infrastructure at Portkey.",
+        "public_profile_url": "https://portkey.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://portkey.ai", "evidence_note": "Official Portkey team listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "description": "Full-stack sovereign generative AI startup building Indic LLMs, speech models, and enterprise voice agents.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Multilingual Indian language models, speech-to-text/text-to-speech APIs, and enterprise conversational agents.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "PyTorch", "FastAPI", "Kubernetes", "Docker", "PostgreSQL"],
+    "target_roles": ["ML Engineer", "AI Engineer", "Backend Engineer", "Infrastructure Engineer"],
+    "source_url": "https://www.sarvam.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Vivek Raghavan",
+        "designation": "Co-founder",
+        "bio": "Co-founder at Sarvam AI; previously Chief AI Evangelist at EkStep and contributor to India's digital public infrastructure.",
+        "public_profile_url": "https://www.sarvam.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.sarvam.ai", "evidence_note": "Official Sarvam AI leadership bio."}
+        ]
+      },
+      {
+        "name": "Pratyush Kumar",
+        "designation": "Co-founder",
+        "bio": "Co-founder at Sarvam AI and co-creator of AI4Bharat at IIT Madras.",
+        "public_profile_url": "https://www.sarvam.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.sarvam.ai", "evidence_note": "Official Sarvam AI leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Krutrim",
+    "website": "https://www.olakrutrim.com",
+    "description": "Indian AI computing stack developing multilingual foundation models, AI assistants, and GPU cloud services.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Krutrim Cloud inference APIs, multilingual Indic LLMs, and agentic consumer assistants.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "PyTorch", "C++", "Kubernetes", "Docker", "FastAPI"],
+    "target_roles": ["AI Engineer", "Systems Engineer", "Backend Engineer", "MLOps Engineer"],
+    "source_url": "https://www.olakrutrim.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Bhavish Aggarwal",
+        "designation": "Founder",
+        "bio": "Founder of Ola and Krutrim, building sovereign AI compute and multilingual models in India.",
+        "public_profile_url": "https://www.olakrutrim.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.olakrutrim.com", "evidence_note": "Official Krutrim founder announcement."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Soket AI",
+    "website": "https://soket.ai",
+    "description": "Deep-tech AI startup building foundational multilingual models and enterprise AI inference systems for India.",
+    "industry": "AI",
+    "location": "Gurugram",
+    "product_info": "Custom open-weight foundation models and domain-tuned enterprise GenAI pipelines.",
+    "stage": "Seed",
+    "tech_tags": ["Python", "PyTorch", "C++", "Linux", "Docker", "FastAPI"],
+    "target_roles": ["ML Engineer", "AI Researcher", "Backend Engineer"],
+    "source_url": "https://soket.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhishek Upperwal",
+        "designation": "Founder & CEO",
+        "bio": "Founder of Soket AI focused on efficient large language models and Indic AI research.",
+        "public_profile_url": "https://soket.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://soket.ai", "evidence_note": "Official Soket AI founder listing."}
+        ]
+      },
+      {
+        "name": "Dr. Mayank Singh",
+        "designation": "Co-founder",
+        "bio": "Co-founder and NLP researcher contributing to multilingual model training.",
+        "public_profile_url": "https://soket.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://soket.ai", "evidence_note": "Official Soket AI team listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gnani.ai",
+    "website": "https://www.gnani.ai",
+    "description": "Conversational voice AI platform offering multilingual speech recognition and automated voicebots.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Enterprise voice automation, real-time speech analytics, and agent assist across 14+ Indian languages.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "PyTorch", "TensorFlow", "FastAPI", "PostgreSQL", "Docker"],
+    "target_roles": ["AI Engineer", "Backend Engineer", "Speech ML Engineer"],
+    "source_url": "https://www.gnani.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ganesh Gopalan",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO driving enterprise conversational AI adoption at Gnani.ai.",
+        "public_profile_url": "https://www.gnani.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.gnani.ai", "evidence_note": "Official leadership profile."}
+        ]
+      },
+      {
+        "name": "Ananth Nagaraj",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading speech recognition and voice AI engineering.",
+        "public_profile_url": "https://www.gnani.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.gnani.ai", "evidence_note": "Official leadership profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Nurix AI",
+    "website": "https://nurix.ai",
+    "description": "Enterprise AI agent platform building custom human-like voice and workflow agents for customer operations.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Custom enterprise AI agents integrated into CRM, ticketing, and telephony workflows.",
+    "stage": "Seed",
+    "tech_tags": ["Python", "TypeScript", "React", "FastAPI", "PostgreSQL", "Docker"],
+    "target_roles": ["AI Engineer", "Full-Stack Engineer", "Backend Engineer"],
+    "source_url": "https://nurix.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Mukesh Bansal",
+        "designation": "Co-founder",
+        "bio": "Co-founder of Nurix AI; previously founded Myntra and Cult.fit.",
+        "public_profile_url": "https://nurix.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://nurix.ai", "evidence_note": "Official Nurix AI announcement."}
+        ]
+      },
+      {
+        "name": "Abhishek Asawa",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading enterprise AI deployment and engineering at Nurix AI.",
+        "public_profile_url": "https://nurix.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://nurix.ai", "evidence_note": "Public founder registry and Nurix AI profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Convin",
+    "website": "https://convin.ai",
+    "description": "AI conversation intelligence platform analyzing sales and support calls to boost revenue team performance.",
+    "industry": "SaaS",
+    "location": "Bengaluru",
+    "product_info": "Automated call QA, coaching insights, and CRM sync across voice, video, and email interactions.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "React", "TypeScript", "PostgreSQL", "Django", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "ML Engineer"],
+    "source_url": "https://convin.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ashish Santhalia",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Convin; IIT Delhi alumnus building AI sales intelligence.",
+        "public_profile_url": "https://convin.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://convin.ai", "evidence_note": "Official Convin leadership listing."}
+        ]
+      },
+      {
+        "name": "Bharat Patidar",
+        "designation": "Co-founder",
+        "bio": "Co-founder overseeing product and customer intelligence at Convin.",
+        "public_profile_url": "https://convin.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://convin.ai", "evidence_note": "Official Convin team listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Yellow.ai",
+    "website": "https://yellow.ai",
+    "description": "Enterprise conversational AI platform automating customer and employee experiences across 35+ channels.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Dynamic AI agents powered by multi-LLM orchestration for support, commerce, and ITSM workflows.",
+    "stage": "Series C",
+    "tech_tags": ["Node.js", "Python", "TypeScript", "React", "MongoDB", "Kubernetes"],
+    "target_roles": ["Software Engineer", "Backend Engineer", "AI Engineer"],
+    "source_url": "https://yellow.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Raghu Ravinutala",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO scaling Yellow.ai's enterprise conversational automation globally.",
+        "public_profile_url": "https://yellow.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://yellow.ai", "evidence_note": "Official Yellow.ai leadership page."}
+        ]
+      },
+      {
+        "name": "Rashid Khan",
+        "designation": "Co-founder & CPO",
+        "bio": "Co-founder driving product strategy and AI agent capabilities at Yellow.ai.",
+        "public_profile_url": "https://yellow.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://yellow.ai", "evidence_note": "Official Yellow.ai leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Neysa",
+    "website": "https://neysa.ai",
+    "description": "AI acceleration cloud system offering GPU-as-a-service and GenAI MLOps orchestration for enterprises.",
+    "industry": "AI",
+    "location": "Mumbai",
+    "product_info": "Managed AI compute clusters, model serving, and observability tailored for Indian enterprises.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "Kubernetes", "Docker", "Linux", "C++", "PyTorch"],
+    "target_roles": ["Systems Engineer", "MLOps Engineer", "Backend Engineer"],
+    "source_url": "https://neysa.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Sharad Sanghi",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Neysa; previously founded Netmagic Solutions.",
+        "public_profile_url": "https://neysa.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://neysa.ai", "evidence_note": "Official Neysa leadership listing."}
+        ]
+      },
+      {
+        "name": "Anindya Das",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading AI cloud architecture at Neysa.",
+        "public_profile_url": "https://neysa.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://neysa.ai", "evidence_note": "Official Neysa leadership listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "HyperVerge",
+    "website": "https://www.hyperverge.co",
+    "description": "AI-powered identity verification, digital onboarding, and fraud prevention infrastructure.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Computer vision KYC APIs, video verification, and automated underwriting for fintechs and banks.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "PyTorch", "Go", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "ML Engineer", "Full-Stack Engineer"],
+    "source_url": "https://www.hyperverge.co",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Kedar Kulkarni",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of HyperVerge; IIT Madras alumnus focused on AI-driven digital trust.",
+        "public_profile_url": "https://www.hyperverge.co",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.hyperverge.co", "evidence_note": "Official HyperVerge leadership listing."}
+        ]
+      },
+      {
+        "name": "Kishore Natarajan",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading technology and computer vision systems at HyperVerge.",
+        "public_profile_url": "https://www.hyperverge.co",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.hyperverge.co", "evidence_note": "Official HyperVerge team listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rocketium",
+    "website": "https://rocketium.ai",
+    "description": "AI creative operations platform helping marketing teams automate ad production and campaign assets.",
+    "industry": "SaaS",
+    "location": "Bengaluru",
+    "product_info": "Brand-compliant image/video generation and enterprise creative workflow automation.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "React", "TypeScript", "Node.js", "PostgreSQL", "AWS"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Frontend Engineer"],
+    "source_url": "https://rocketium.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Satej Sirur",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Rocketium building creative automation software.",
+        "public_profile_url": "https://rocketium.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://rocketium.ai", "evidence_note": "Official Rocketium profile."}
+        ]
+      },
+      {
+        "name": "Anurag Dwivedi",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading Rocketium's rendering and AI engineering stack.",
+        "public_profile_url": "https://rocketium.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://rocketium.ai", "evidence_note": "Official Rocketium profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Razorpay",
+    "website": "https://razorpay.com",
+    "description": "Full-stack Indian financial infrastructure powering payment gateways, business banking, and payroll.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Payment gateway, RazorpayX business banking, UPI infrastructure, and merchant lending APIs.",
+    "stage": "Growth",
+    "tech_tags": ["Go", "PHP", "Python", "React", "TypeScript", "MySQL", "PostgreSQL", "Kubernetes"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Systems Engineer", "Frontend Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/razorpay",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Harshil Mathur",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Razorpay (YC W15); IIT Roorkee alumnus building India's digital payments backbone.",
+        "public_profile_url": "https://www.ycombinator.com/companies/razorpay",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/razorpay", "evidence_note": "YC portfolio profile."}
+        ]
+      },
+      {
+        "name": "Shashank Kumar",
+        "designation": "Co-founder & MD",
+        "bio": "Co-founder of Razorpay overseeing core payments technology and developer ecosystem.",
+        "public_profile_url": "https://www.ycombinator.com/companies/razorpay",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/razorpay", "evidence_note": "YC portfolio profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Groww",
+    "website": "https://groww.in",
+    "description": "Retail investment platform enabling stocks, mutual funds, F&O, and UPI payments in India.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Mobile and web trading brokerage and direct mutual fund investment platform.",
+    "stage": "Growth",
+    "tech_tags": ["Java", "Python", "React", "Next.js", "TypeScript", "PostgreSQL", "Kafka"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Frontend Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/groww",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Lalit Keshre",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Groww (YC W18); IIT Bombay alumnus simplifying investing in India.",
+        "public_profile_url": "https://www.ycombinator.com/companies/groww",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/groww", "evidence_note": "YC company directory."}
+        ]
+      },
+      {
+        "name": "Harsh Jain",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder leading operations and growth at Groww.",
+        "public_profile_url": "https://www.ycombinator.com/companies/groww",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/groww", "evidence_note": "YC company directory."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zerodha",
+    "website": "https://zerodha.com",
+    "description": "India's largest retail stockbroker and financial technology platform, bootstrapped and engineering-first.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Kite trading platform, Coin mutual funds, and open developer trading APIs (Kite Connect).",
+    "stage": "Bootstrapped",
+    "tech_tags": ["Go", "Python", "PostgreSQL", "Vue", "Linux", "Redis", "REST APIs"],
+    "target_roles": ["Systems Engineer", "Backend Engineer", "Software Engineer"],
+    "source_url": "https://zerodha.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Nithin Kamath",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Zerodha and Rainmatter, pioneering discount broking in India.",
+        "public_profile_url": "https://zerodha.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://zerodha.com", "evidence_note": "Official Zerodha leadership bio."}
+        ]
+      },
+      {
+        "name": "Nikhil Kamath",
+        "designation": "Co-founder",
+        "bio": "Co-founder of Zerodha and True Beacon.",
+        "public_profile_url": "https://zerodha.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://zerodha.com", "evidence_note": "Official Zerodha leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "CRED",
+    "website": "https://cred.club",
+    "description": "High-trust Indian fintech club offering credit card bill payments, UPI, lending, and wealth products.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Design-forward consumer fintech super-app for creditworthy members in India.",
+    "stage": "Growth",
+    "tech_tags": ["Java", "Go", "Python", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Frontend Engineer", "Software Engineer"],
+    "source_url": "https://cred.club",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Kunal Shah",
+        "designation": "Founder & CEO",
+        "bio": "Founder of CRED and previously co-founder of FreeCharge.",
+        "public_profile_url": "https://cred.club",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://cred.club", "evidence_note": "Official CRED site and investor listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cashfree Payments",
+    "website": "https://www.cashfree.com",
+    "description": "Payments and API banking company powering instant payouts, payment gateways, and KYC verification.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Developer-first payout APIs, payment links, subscriptions, and identity verification suite.",
+    "stage": "Series B",
+    "tech_tags": ["Java", "Go", "Python", "React", "MySQL", "PostgreSQL", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Security Engineer"],
+    "source_url": "https://www.cashfree.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Akash Sinha",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Cashfree Payments (YC S17); IIIT Hyderabad alumnus.",
+        "public_profile_url": "https://www.cashfree.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.cashfree.com", "evidence_note": "Official Cashfree leadership page."}
+        ]
+      },
+      {
+        "name": "Reeju Datta",
+        "designation": "Co-founder",
+        "bio": "Co-founder at Cashfree Payments leading engineering and merchant infrastructure.",
+        "public_profile_url": "https://www.cashfree.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.cashfree.com", "evidence_note": "Official Cashfree leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Setu",
+    "website": "https://setu.co",
+    "description": "API infrastructure provider enabling Indian businesses to integrate UPI, Account Aggregator, and BBPS.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Financial data & payments middleware including Account Aggregator APIs, UPI DeepLinks, and ONDC/OCEN rails.",
+    "stage": "Series A",
+    "tech_tags": ["Go", "Python", "FastAPI", "PostgreSQL", "Docker", "Kubernetes", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Platform Engineer"],
+    "source_url": "https://setu.co",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Sahil Kini",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder of Setu; previously worked on IndiaStack and Aadhaar ecosystem products.",
+        "public_profile_url": "https://setu.co",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://setu.co", "evidence_note": "Official Setu leadership bio."}
+        ]
+      },
+      {
+        "name": "Nikhil Kumar",
+        "designation": "Co-founder",
+        "bio": "Co-founder at Setu and early contributor to UPI and IndiaStack API standards.",
+        "public_profile_url": "https://setu.co",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://setu.co", "evidence_note": "Official Setu leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Juspay",
+    "website": "https://juspay.in",
+    "description": "High-scale payments orchestration platform processing over 100M daily transactions in India.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Hyperswitch open-source payments router, native UPI SDKs, and checkout orchestration.",
+    "stage": "Series C",
+    "tech_tags": ["Haskell", "Rust", "Python", "PostgreSQL", "Docker", "Kubernetes"],
+    "target_roles": ["Systems Engineer", "Backend Engineer", "Software Engineer"],
+    "source_url": "https://juspay.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Vimal Kumar",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Juspay, championing functional programming and open-source payments infra.",
+        "public_profile_url": "https://juspay.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://juspay.in", "evidence_note": "Official Juspay website."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Decentro",
+    "website": "https://decentro.tech",
+    "description": "Full-stack API banking platform simplifying KYC, virtual accounts, and automated payments for businesses.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Plug-and-play banking APIs for virtual accounts, UPI collections, and automated identity checks.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "Flask", "FastAPI", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Python Engineer", "Software Engineer"],
+    "source_url": "https://decentro.tech",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Rohit Taneja",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Decentro (YC S20), focused on modular banking APIs.",
+        "public_profile_url": "https://decentro.tech",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://decentro.tech", "evidence_note": "Official Decentro profile."}
+        ]
+      },
+      {
+        "name": "Pratik Daudkhane",
+        "designation": "Co-founder",
+        "bio": "Co-founder overseeing product and banking partnerships at Decentro.",
+        "public_profile_url": "https://decentro.tech",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://decentro.tech", "evidence_note": "Official Decentro profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "M2P Fintech",
+    "website": "https://m2pfintech.com",
+    "description": "API infrastructure company enabling banks and fintechs to launch custom cards, credit, and payments.",
+    "industry": "Fintech",
+    "location": "Chennai",
+    "product_info": "Core banking, card issuance, BNPL, and payment switch infrastructure across Asia.",
+    "stage": "Series C",
+    "tech_tags": ["Java", "Python", "PostgreSQL", "Docker", "Kubernetes", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Platform Engineer"],
+    "source_url": "https://m2pfintech.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Madhusudanan Rangarajan",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO driving fintech API infrastructure at M2P Fintech.",
+        "public_profile_url": "https://m2pfintech.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://m2pfintech.com", "evidence_note": "Official M2P Fintech leadership listing."}
+        ]
+      },
+      {
+        "name": "Muthukumar Ayyakkannu",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading platform operations and delivery at M2P Fintech.",
+        "public_profile_url": "https://m2pfintech.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://m2pfintech.com", "evidence_note": "Official M2P Fintech leadership listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "FinBox",
+    "website": "https://finbox.in",
+    "description": "Credit infrastructure and embedded finance platform powering digital lending workflows.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Risk intelligence SDKs, bank statement analyzers, and plug-and-play loan origination APIs.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "FastAPI", "Django", "PostgreSQL", "React", "AWS"],
+    "target_roles": ["Backend Engineer", "Data Engineer", "Full-Stack Engineer"],
+    "source_url": "https://finbox.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Rajat Deshpande",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at FinBox building embedded credit infrastructure.",
+        "public_profile_url": "https://finbox.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://finbox.in", "evidence_note": "Official FinBox site and investor listing."}
+        ]
+      },
+      {
+        "name": "Anant Deshpande",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading risk analytics and engineering at FinBox.",
+        "public_profile_url": "https://finbox.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://finbox.in", "evidence_note": "Official FinBox site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Perfios",
+    "website": "https://perfios.ai",
+    "description": "B2B SaaS fintech providing real-time financial data aggregation, analysis, and credit underwriting.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Bank statement, GST, and ITR analytics APIs used by Indian banks and NBFCs.",
+    "stage": "Growth",
+    "tech_tags": ["Java", "Python", "PostgreSQL", "SQL", "Docker", "AWS"],
+    "target_roles": ["Backend Engineer", "Data Engineer", "Software Engineer"],
+    "source_url": "https://perfios.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "V.R. Govindarajan",
+        "designation": "Co-founder & Chairman",
+        "bio": "Co-founder of Perfios building financial data decisioning platforms.",
+        "public_profile_url": "https://perfios.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://perfios.ai", "evidence_note": "Official Perfios leadership page."}
+        ]
+      },
+      {
+        "name": "Debasish Chakraborty",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder leading Perfios's core data processing and AI extraction architecture.",
+        "public_profile_url": "https://perfios.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://perfios.ai", "evidence_note": "Official Perfios leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Open Financial Technologies",
+    "website": "https://open.money",
+    "description": "SME neobanking platform combining business banking, automated bookkeeping, and payout workflows.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Connected business accounts, GST invoicing, and developer API banking suite (Zwitch).",
+    "stage": "Growth",
+    "tech_tags": ["Python", "Node.js", "React", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://open.money",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Anish Achuthan",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Open Money building SME banking automation in India.",
+        "public_profile_url": "https://open.money",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://open.money", "evidence_note": "Official Open Money founder listing."}
+        ]
+      },
+      {
+        "name": "Mabel Chacko",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder leading operations and fintech product partnerships at Open Money.",
+        "public_profile_url": "https://open.money",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://open.money", "evidence_note": "Official Open Money founder listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Khatabook",
+    "website": "https://khatabook.com",
+    "description": "Digital ledger and financial management SaaS serving millions of Indian MSMEs.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Mobile accounting ledger, UPI payment reminders, and working capital solutions for small merchants.",
+    "stage": "Series C",
+    "tech_tags": ["Go", "Python", "React", "PostgreSQL", "Kubernetes", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Android Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/khatabook",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ravish Naresh",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Khatabook (YC S18); IIT Bombay alumnus previously co-founded Housing.com.",
+        "public_profile_url": "https://www.ycombinator.com/companies/khatabook",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/khatabook", "evidence_note": "YC portfolio profile."}
+        ]
+      },
+      {
+        "name": "Ashish Sonone",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading product engineering at Khatabook.",
+        "public_profile_url": "https://www.ycombinator.com/companies/khatabook",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/khatabook", "evidence_note": "YC portfolio profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Clear",
+    "website": "https://cleartax.in",
+    "description": "Financial SaaS platform automating GST compliance, e-invoicing, and enterprise tax workflows.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Enterprise GST/TDS compliance APIs, e-invoicing engines, and consumer tax filing.",
+    "stage": "Series C",
+    "tech_tags": ["Java", "Python", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/cleartax",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Archit Gupta",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Clear (ClearTax, YC S14), building India's tax and financial compliance SaaS.",
+        "public_profile_url": "https://www.ycombinator.com/companies/cleartax",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/cleartax", "evidence_note": "YC portfolio profile."}
+        ]
+      },
+      {
+        "name": "Srivatsan Chari",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading enterprise engineering and compliance products at Clear.",
+        "public_profile_url": "https://www.ycombinator.com/companies/cleartax",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/cleartax", "evidence_note": "YC portfolio profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Smallcase",
+    "website": "https://www.smallcase.com",
+    "description": "Wealth-tech platform enabling thematic baskets of stocks and ETFs integrated with Indian brokerages.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Thematic portfolio APIs, investment gateways, and wealth-management tooling.",
+    "stage": "Series C",
+    "tech_tags": ["Node.js", "Python", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Frontend Engineer"],
+    "source_url": "https://www.smallcase.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Vasanth Kamath",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Smallcase; IIT Kharagpur alumnus.",
+        "public_profile_url": "https://www.smallcase.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.smallcase.com", "evidence_note": "Official Smallcase leadership page."}
+        ]
+      },
+      {
+        "name": "Anugrah Shrivastava",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading quantitative research and portfolio products at Smallcase.",
+        "public_profile_url": "https://www.smallcase.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.smallcase.com", "evidence_note": "Official Smallcase leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fi Money",
+    "website": "https://fi.money",
+    "description": "Digital banking and personal wealth management app for salaried professionals in India.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Savings accounts, automated rules, mutual funds, and smart spend analytics.",
+    "stage": "Series C",
+    "tech_tags": ["Go", "Python", "React", "PostgreSQL", "Kubernetes", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://fi.money",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Sujith Narayanan",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder of Fi Money; previously led Google Pay (Tez) in India.",
+        "public_profile_url": "https://fi.money",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://fi.money", "evidence_note": "Official Fi Money leadership bio."}
+        ]
+      },
+      {
+        "name": "Sumit Gwalani",
+        "designation": "Co-founder",
+        "bio": "Co-founder at Fi Money; former Google Pay product engineering leader.",
+        "public_profile_url": "https://fi.money",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://fi.money", "evidence_note": "Official Fi Money leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Jar",
+    "website": "https://www.myjar.app",
+    "description": "Micro-savings and digital gold investment fintech app automating spare-change savings.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "UPI autopay micro-investing, digital gold savings, and consumer credit.",
+    "stage": "Series B",
+    "tech_tags": ["Node.js", "Python", "Go", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://www.myjar.app",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Nishchay AG",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO driving financial inclusion via micro-savings at Jar.",
+        "public_profile_url": "https://www.myjar.app",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.myjar.app", "evidence_note": "Official Jar site."}
+        ]
+      },
+      {
+        "name": "Misbah Ashraf",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading product growth and partnerships at Jar.",
+        "public_profile_url": "https://www.myjar.app",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.myjar.app", "evidence_note": "Official Jar site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Slice",
+    "website": "https://www.sliceit.com",
+    "description": "Consumer banking and payments platform offering UPI, credit lines, and digital banking services.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Digital bank accounts, UPI payments, and credit experiences for young Indians.",
+    "stage": "Series C",
+    "tech_tags": ["Go", "Python", "React", "PostgreSQL", "Kafka", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Security Engineer"],
+    "source_url": "https://www.sliceit.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Rajan Bajaj",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Slice; IIT Kharagpur alumnus.",
+        "public_profile_url": "https://www.sliceit.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.sliceit.com", "evidence_note": "Official Slice website."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Plum",
+    "website": "https://www.plumhq.com",
+    "description": "B2B employee health insurance and benefits platform designed for modern Indian startups.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Self-serve corporate health insurance, telehealth, and claims APIs.",
+    "stage": "Series A",
+    "tech_tags": ["TypeScript", "Node.js", "React", "PostgreSQL", "Python", "AWS"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Product Engineer"],
+    "source_url": "https://www.plumhq.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhishek Poddar",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Plum simplifying corporate health benefits.",
+        "public_profile_url": "https://www.plumhq.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.plumhq.com", "evidence_note": "Official Plum team page."}
+        ]
+      },
+      {
+        "name": "Saurabh Arora",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading engineering at Plum.",
+        "public_profile_url": "https://www.plumhq.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.plumhq.com", "evidence_note": "Official Plum team page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rupifi",
+    "website": "https://www.rupifi.com",
+    "description": "B2B BNPL and digital checkout credit infrastructure for Indian marketplaces and distributors.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Embedded B2B credit APIs, invoice financing, and omnichannel B2B checkout.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "Django", "React", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.rupifi.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Anubhav Jain",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Rupifi building B2B SME credit rails.",
+        "public_profile_url": "https://www.rupifi.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.rupifi.com", "evidence_note": "Official Rupifi site."}
+        ]
+      },
+      {
+        "name": "Jawaid Iqbal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder leading engineering and underwriting tech at Rupifi.",
+        "public_profile_url": "https://www.rupifi.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.rupifi.com", "evidence_note": "Official Rupifi site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bureau",
+    "website": "https://bureau.id",
+    "description": "No-code identity decisioning, device intelligence, and fraud prevention platform for fintechs.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Behavioral biometrics, device fingerprinting, and risk orchestration APIs.",
+    "stage": "Series A",
+    "tech_tags": ["Go", "Python", "TypeScript", "PostgreSQL", "Kubernetes", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Security Engineer", "Data Engineer"],
+    "source_url": "https://bureau.id",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ranjan Reddy",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO at Bureau building digital identity trust infrastructure.",
+        "public_profile_url": "https://bureau.id",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://bureau.id", "evidence_note": "Official Bureau leadership listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hyperface",
+    "website": "https://www.hyperface.co",
+    "description": "Credit-cards-as-a-service API platform enabling brands and fintechs to launch co-branded cards.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Modular card management, rewards engine, and compliance APIs.",
+    "stage": "Seed",
+    "tech_tags": ["Java", "Python", "React", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Full-Stack Engineer"],
+    "source_url": "https://www.hyperface.co",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ramanathan R.V.",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Hyperface; earlier co-founded Juspay.",
+        "public_profile_url": "https://www.hyperface.co",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.hyperface.co", "evidence_note": "Official Hyperface site."}
+        ]
+      },
+      {
+        "name": "Aishwarya Jaishankar",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder leading banking partnerships and product operations at Hyperface.",
+        "public_profile_url": "https://www.hyperface.co",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.hyperface.co", "evidence_note": "Official Hyperface site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tartan",
+    "website": "https://www.tartanhq.com",
+    "description": "Payroll, HRIS, and employment verification API infrastructure for Indian enterprises and lenders.",
+    "industry": "Fintech",
+    "location": "Gurugram",
+    "product_info": "Unified HRIS/payroll sync APIs (Batcave) and real-time income verification.",
+    "stage": "Seed",
+    "tech_tags": ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL", "Docker"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.tartanhq.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Pramey Jain",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Tartan building consent-driven payroll data APIs.",
+        "public_profile_url": "https://www.tartanhq.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.tartanhq.com", "evidence_note": "Official Tartan website."}
+        ]
+      },
+      {
+        "name": "Meet Semlani",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder leading Tartan's API connectivity and security architecture.",
+        "public_profile_url": "https://www.tartanhq.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.tartanhq.com", "evidence_note": "Official Tartan website."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Credgenics",
+    "website": "https://www.credgenics.com",
+    "description": "AI-powered SaaS debt collections and legal automation platform for banks and NBFCs.",
+    "industry": "Fintech",
+    "location": "Noida",
+    "product_info": "Omnichannel borrower communication, predictive risk scoring, and digital collection workflows.",
+    "stage": "Series B",
+    "tech_tags": ["Python", "FastAPI", "Django", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "ML Engineer"],
+    "source_url": "https://www.credgenics.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Rishabh Goel",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Credgenics; IIT Delhi alumnus.",
+        "public_profile_url": "https://www.credgenics.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.credgenics.com", "evidence_note": "Official Credgenics leadership page."}
+        ]
+      },
+      {
+        "name": "Anand Agrawal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading Credgenics's platform engineering and AI stack.",
+        "public_profile_url": "https://www.credgenics.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.credgenics.com", "evidence_note": "Official Credgenics leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Postman",
+    "website": "https://www.postman.com",
+    "description": "Global API development, testing, documentation, and collaboration platform founded in India.",
+    "industry": "DevTools",
+    "location": "Bengaluru",
+    "product_info": "API workspaces, automated test runners, mock servers, and OpenAPI governance.",
+    "stage": "Growth",
+    "tech_tags": ["JavaScript", "TypeScript", "Node.js", "React", "MySQL", "AWS", "REST APIs"],
+    "target_roles": ["Software Engineer", "Backend Engineer", "Frontend Engineer", "Platform Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/postman",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhinav Asthana",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Postman; BITS Pilani alumnus.",
+        "public_profile_url": "https://www.postman.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.postman.com", "evidence_note": "Official Postman leadership bio."}
+        ]
+      },
+      {
+        "name": "Ankit Sobti",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing Postman's engineering platform.",
+        "public_profile_url": "https://www.postman.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.postman.com", "evidence_note": "Official Postman leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "BrowserStack",
+    "website": "https://www.browserstack.com",
+    "description": "Cloud web and mobile testing platform providing instant access to 20,000+ real devices and browsers.",
+    "industry": "DevTools",
+    "location": "Mumbai",
+    "product_info": "Automated Playwright/Selenium cloud grids, visual regression testing, and accessibility testing.",
+    "stage": "Growth",
+    "tech_tags": ["Ruby", "Node.js", "Python", "React", "Docker", "Kubernetes", "Playwright"],
+    "target_roles": ["Backend Engineer", "Infrastructure Engineer", "Software Engineer"],
+    "source_url": "https://www.browserstack.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ritesh Arora",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of BrowserStack; IIT Bombay alumnus.",
+        "public_profile_url": "https://www.browserstack.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.browserstack.com", "evidence_note": "Official BrowserStack leadership page."}
+        ]
+      },
+      {
+        "name": "Nakul Aggarwal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading real-device cloud virtualization at BrowserStack.",
+        "public_profile_url": "https://www.browserstack.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.browserstack.com", "evidence_note": "Official BrowserStack leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sprinto",
+    "website": "https://sprinto.com",
+    "description": "Automated security compliance platform helping SaaS companies achieve SOC 2, ISO 27001, and GDPR.",
+    "industry": "SaaS",
+    "location": "Bengaluru",
+    "product_info": "Continuous cloud security posture monitoring, automated evidence collection, and audit readiness.",
+    "stage": "Series B",
+    "tech_tags": ["TypeScript", "Node.js", "React", "Python", "PostgreSQL", "AWS"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Security Engineer"],
+    "source_url": "https://sprinto.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Girish Redekar",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Sprinto; previously founded Recruiterbox.",
+        "public_profile_url": "https://sprinto.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://sprinto.com", "evidence_note": "Official Sprinto leadership page."}
+        ]
+      },
+      {
+        "name": "Raghuveer Kancherla",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading technology and compliance automation at Sprinto.",
+        "public_profile_url": "https://sprinto.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://sprinto.com", "evidence_note": "Official Sprinto leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Scrut Automation",
+    "website": "https://www.scrut.io",
+    "description": "Risk-first GRC and cloud security compliance automation SaaS for fast-growing tech companies.",
+    "industry": "SaaS",
+    "location": "Gurugram",
+    "product_info": "Automated cloud risk monitoring, vendor risk management, and compliance workflows.",
+    "stage": "Series A",
+    "tech_tags": ["Node.js", "TypeScript", "React", "Python", "PostgreSQL", "AWS"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Cloud Security Engineer"],
+    "source_url": "https://www.scrut.io",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Kush Kaushik",
+        "designation": "Co-founder",
+        "bio": "Co-founder at Scrut Automation focused on GRC automation and enterprise security.",
+        "public_profile_url": "https://www.scrut.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.scrut.io", "evidence_note": "Official Scrut Automation site."}
+        ]
+      },
+      {
+        "name": "Jayesh Gadewar",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading engineering and product at Scrut Automation.",
+        "public_profile_url": "https://www.scrut.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.scrut.io", "evidence_note": "Official Scrut Automation site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Chargebee",
+    "website": "https://www.chargebee.com",
+    "description": "Subscription billing and revenue growth management SaaS platform for global subscription businesses.",
+    "industry": "SaaS",
+    "location": "Chennai",
+    "product_info": "Recurring billing APIs, usage-based metering, dunning, and revenue recognition.",
+    "stage": "Growth",
+    "tech_tags": ["Java", "Python", "React", "TypeScript", "MySQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Full-Stack Engineer"],
+    "source_url": "https://www.chargebee.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Krish Subramanian",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Chargebee, scaling Indian B2B SaaS globally.",
+        "public_profile_url": "https://www.chargebee.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.chargebee.com", "evidence_note": "Official Chargebee leadership page."}
+        ]
+      },
+      {
+        "name": "Rajaraman Santhanam",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading operations and enterprise growth at Chargebee.",
+        "public_profile_url": "https://www.chargebee.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.chargebee.com", "evidence_note": "Official Chargebee leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Freshworks",
+    "website": "https://www.freshworks.com",
+    "description": "AI-assisted customer service, CRM, and IT service management SaaS suite built out of Chennai.",
+    "industry": "SaaS",
+    "location": "Chennai",
+    "product_info": "Freshdesk, Freshsales, and Freshservice cloud products.",
+    "stage": "Public",
+    "tech_tags": ["Ruby", "Java", "Python", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Software Engineer", "Backend Engineer", "Frontend Engineer"],
+    "source_url": "https://www.freshworks.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Girish Mathrubootham",
+        "designation": "Co-founder & Executive Chairman",
+        "bio": "Co-founder of Freshworks and pioneer of India's global SaaS wave.",
+        "public_profile_url": "https://www.freshworks.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.freshworks.com", "evidence_note": "Official Freshworks leadership bio."}
+        ]
+      },
+      {
+        "name": "Shan Krishnasamy",
+        "designation": "Co-founder",
+        "bio": "Co-founder and founding technical architect of Freshworks.",
+        "public_profile_url": "https://www.freshworks.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.freshworks.com", "evidence_note": "Official Freshworks leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Darwinbox",
+    "website": "https://www.darwinbox.com",
+    "description": "Cloud HRMS and enterprise talent management SaaS platform serving enterprises across Asia.",
+    "industry": "SaaS",
+    "location": "Hyderabad",
+    "product_info": "Core HR, payroll, recruitment, performance, and AI employee assistant.",
+    "stage": "Series D",
+    "tech_tags": ["PHP", "Node.js", "Python", "React", "MySQL", "MongoDB", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.darwinbox.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Jayant Paleti",
+        "designation": "Co-founder",
+        "bio": "Co-founder driving product strategy and enterprise growth at Darwinbox.",
+        "public_profile_url": "https://www.darwinbox.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.darwinbox.com", "evidence_note": "Official Darwinbox leadership page."}
+        ]
+      },
+      {
+        "name": "Chaitanya Peddi",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading product design and technology at Darwinbox.",
+        "public_profile_url": "https://www.darwinbox.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.darwinbox.com", "evidence_note": "Official Darwinbox leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Keka",
+    "website": "https://www.keka.com",
+    "description": "Employee-centric HR, payroll, and PSA SaaS platform for Indian SMEs and mid-market firms.",
+    "industry": "SaaS",
+    "location": "Hyderabad",
+    "product_info": "Automated Indian payroll compliance, attendance, OKRs, and hiring workflows.",
+    "stage": "Series A",
+    "tech_tags": ["C#", ".NET", "TypeScript", "Angular", "SQL", "Azure"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Software Engineer"],
+    "source_url": "https://www.keka.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Vijay Yalamanchili",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Keka building modern HR and payroll SaaS in Hyderabad.",
+        "public_profile_url": "https://www.keka.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.keka.com", "evidence_note": "Official Keka site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Leena AI",
+    "website": "https://leena.ai",
+    "description": "Autonomous conversational AI work assistant for enterprise HR and IT service delivery.",
+    "industry": "AI",
+    "location": "Gurugram",
+    "product_info": "Enterprise knowledge search, ticket resolution, and employee onboarding automation.",
+    "stage": "Series B",
+    "tech_tags": ["Python", "FastAPI", "Node.js", "React", "PostgreSQL", "Docker"],
+    "target_roles": ["AI Engineer", "Backend Engineer", "Full-Stack Engineer"],
+    "source_url": "https://leena.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Adit Jain",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Leena AI (YC S18); IIT Delhi alumnus.",
+        "public_profile_url": "https://leena.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://leena.ai", "evidence_note": "Official Leena AI profile."}
+        ]
+      },
+      {
+        "name": "Mayank Goyal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing Leena AI's NLP and enterprise integrations.",
+        "public_profile_url": "https://leena.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://leena.ai", "evidence_note": "Official Leena AI profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "LeadSquared",
+    "website": "https://www.leadsquared.com",
+    "description": "High-velocity sales execution CRM and marketing automation SaaS built in India.",
+    "industry": "SaaS",
+    "location": "Bengaluru",
+    "product_info": "Lead capture, workflow automation, field sales CRM, and analytics.",
+    "stage": "Series C",
+    "tech_tags": ["C#", "Python", "React", "SQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.leadsquared.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Nilesh Patel",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of LeadSquared driving high-velocity sales CRM innovation.",
+        "public_profile_url": "https://www.leadsquared.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.leadsquared.com", "evidence_note": "Official LeadSquared leadership page."}
+        ]
+      },
+      {
+        "name": "Prashant Singh",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder overseeing engineering and platform scale at LeadSquared.",
+        "public_profile_url": "https://www.leadsquared.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.leadsquared.com", "evidence_note": "Official LeadSquared leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gupshup",
+    "website": "https://www.gupshup.io",
+    "description": "Conversational messaging and AI agent platform enabling customer engagement over WhatsApp, RCS, and SMS.",
+    "industry": "SaaS",
+    "location": "Mumbai",
+    "product_info": "Omnichannel messaging APIs and no-code conversational AI bot builder.",
+    "stage": "Growth",
+    "tech_tags": ["Java", "Python", "Node.js", "React", "PostgreSQL", "Kafka"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "AI Engineer"],
+    "source_url": "https://www.gupshup.io",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Beerud Sheth",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Gupshup; IIT Bombay alumnus and previously co-founded Elance (Upwork).",
+        "public_profile_url": "https://www.gupshup.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.gupshup.io", "evidence_note": "Official Gupshup leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dukaan",
+    "website": "https://mydukaan.io",
+    "description": "DIY e-commerce store builder and headless commerce infrastructure for SMBs and D2C brands.",
+    "industry": "E-commerce",
+    "location": "Bengaluru",
+    "product_info": "Fast online storefront builder, catalog management, and AI commerce tools.",
+    "stage": "Seed",
+    "tech_tags": ["Python", "Django", "React", "Next.js", "TypeScript", "PostgreSQL", "Redis"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Frontend Engineer"],
+    "source_url": "https://mydukaan.io",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Suumit Shah",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Dukaan building fast commerce software for merchants.",
+        "public_profile_url": "https://mydukaan.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://mydukaan.io", "evidence_note": "Official Dukaan site."}
+        ]
+      },
+      {
+        "name": "Subhash Choudhary",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing Dukaan's cloud architecture and storefront engine.",
+        "public_profile_url": "https://mydukaan.io",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://mydukaan.io", "evidence_note": "Official Dukaan site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Meesho",
+    "website": "https://www.meesho.com",
+    "description": "India's leading value-focused e-commerce marketplace connecting small sellers and budget shoppers.",
+    "industry": "E-commerce",
+    "location": "Bengaluru",
+    "product_info": "Zero-commission seller platform, discovery feed, and nationwide logistics orchestration.",
+    "stage": "Growth",
+    "tech_tags": ["Java", "Python", "Go", "React", "MySQL", "Kafka", "Kubernetes"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "ML Engineer", "Data Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/meesho",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Vidit Aatrey",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Meesho (YC S16); IIT Delhi alumnus.",
+        "public_profile_url": "https://www.ycombinator.com/companies/meesho",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/meesho", "evidence_note": "YC portfolio profile."}
+        ]
+      },
+      {
+        "name": "Sanjeev Barnwal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading Meesho's distributed systems and ML platforms.",
+        "public_profile_url": "https://www.ycombinator.com/companies/meesho",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/meesho", "evidence_note": "YC portfolio profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zepto",
+    "website": "https://www.zeptonow.com",
+    "description": "10-minute quick-commerce grocery and essentials delivery platform operating via dark stores.",
+    "industry": "E-commerce",
+    "location": "Mumbai",
+    "product_info": "Hyperlocal inventory forecasting, real-time rider dispatch, and consumer delivery app.",
+    "stage": "Growth",
+    "tech_tags": ["Go", "Python", "Java", "React", "PostgreSQL", "Kafka", "Kubernetes"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/zepto",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Aadit Palicha",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Zepto (YC S21), building ultra-fast urban commerce in India.",
+        "public_profile_url": "https://www.ycombinator.com/companies/zepto",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/zepto", "evidence_note": "YC portfolio profile."}
+        ]
+      },
+      {
+        "name": "Kaivalya Vohra",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO driving Zepto's real-time supply chain and dispatch engineering.",
+        "public_profile_url": "https://www.ycombinator.com/companies/zepto",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/zepto", "evidence_note": "YC portfolio profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Curelink",
+    "website": "https://www.curelink.com",
+    "description": "Preventive healthcare and WhatsApp-first patient care automation platform in India.",
+    "industry": "HealthTech",
+    "location": "Gurugram",
+    "product_info": "Doctor-backed chronic care workflows, vitals tracking, and AI care assistant.",
+    "stage": "Seed",
+    "tech_tags": ["Python", "Node.js", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Software Engineer"],
+    "source_url": "https://www.curelink.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Divyansh Jain",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder at Curelink building scalable chronic care delivery in India.",
+        "public_profile_url": "https://www.curelink.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.curelink.com", "evidence_note": "Official Curelink site."}
+        ]
+      },
+      {
+        "name": "Aman Singla",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading technology and product workflows at Curelink.",
+        "public_profile_url": "https://www.curelink.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.curelink.com", "evidence_note": "Official Curelink site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Orange Health Labs",
+    "website": "https://www.orangehealth.in",
+    "description": "On-demand diagnostics lab delivering 60-minute at-home blood sample collection and rapid digital reports.",
+    "industry": "HealthTech",
+    "location": "Bengaluru",
+    "product_info": "Hyperlocal phlebotomist dispatch, LIMS lab automation, and doctor-facing diagnostic APIs.",
+    "stage": "Series B",
+    "tech_tags": ["Python", "Django", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/orange-health",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Tarun Bhambra",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder of Orange Health Labs (YC S20); previously co-founded Practo's consumer product lines.",
+        "public_profile_url": "https://www.ycombinator.com/companies/orange-health",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/orange-health", "evidence_note": "YC portfolio profile."}
+        ]
+      },
+      {
+        "name": "Dhruv Gupta",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading technology and diagnostic operations at Orange Health Labs.",
+        "public_profile_url": "https://www.ycombinator.com/companies/orange-health",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/orange-health", "evidence_note": "YC portfolio profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ultrahuman",
+    "website": "https://www.ultrahuman.com",
+    "description": "Metabolic health and wearable fitness platform behind the Ultrahuman Ring AIR.",
+    "industry": "HealthTech",
+    "location": "Bengaluru",
+    "product_info": "Smart ring hardware telemetry, sleep/recovery analytics, and continuous glucose monitoring.",
+    "stage": "Series B",
+    "tech_tags": ["Python", "C++", "TypeScript", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Embedded Systems Engineer", "Data Engineer", "Full-Stack Engineer"],
+    "source_url": "https://www.ultrahuman.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Mohit Kumar",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Ultrahuman; previously co-founded Runnr (acquired by Zomato).",
+        "public_profile_url": "https://www.ultrahuman.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.ultrahuman.com", "evidence_note": "Official Ultrahuman leadership listing."}
+        ]
+      },
+      {
+        "name": "Vatsal Singhal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing Ultrahuman hardware and health-data platforms.",
+        "public_profile_url": "https://www.ultrahuman.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.ultrahuman.com", "evidence_note": "Official Ultrahuman leadership listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pristyn Care",
+    "website": "https://www.pristyncare.com",
+    "description": "Tech-enabled secondary care surgical healthcare provider across Indian cities.",
+    "industry": "HealthTech",
+    "location": "Gurugram",
+    "product_info": "End-to-end patient surgical journey, hospital partner SaaS, and insurance workflows.",
+    "stage": "Series E",
+    "tech_tags": ["Node.js", "Python", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Product Engineer"],
+    "source_url": "https://www.pristyncare.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Harsimarbir Singh",
+        "designation": "Co-founder",
+        "bio": "Co-founder driving operations and healthcare network growth at Pristyn Care.",
+        "public_profile_url": "https://www.pristyncare.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.pristyncare.com", "evidence_note": "Official Pristyn Care leadership page."}
+        ]
+      },
+      {
+        "name": "Dr. Vaibhav Kapoor",
+        "designation": "Co-founder",
+        "bio": "Co-founder overseeing clinical quality and medical partnerships at Pristyn Care.",
+        "public_profile_url": "https://www.pristyncare.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.pristyncare.com", "evidence_note": "Official Pristyn Care leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Innovaccer",
+    "website": "https://innovaccer.com",
+    "description": "Healthcare data activation and AI platform unifying clinical patient records.",
+    "industry": "HealthTech",
+    "location": "Noida",
+    "product_info": "Healthcare cloud, interoperability APIs, and AI copilot for care management.",
+    "stage": "Series E",
+    "tech_tags": ["Python", "FastAPI", "React", "PostgreSQL", "Spark", "AWS"],
+    "target_roles": ["Data Engineer", "Backend Engineer", "AI Engineer"],
+    "source_url": "https://innovaccer.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhinav Shashank",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Innovaccer; IIT Kharagpur alumnus.",
+        "public_profile_url": "https://innovaccer.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://innovaccer.com", "evidence_note": "Official Innovaccer leadership page."}
+        ]
+      },
+      {
+        "name": "Kanav Hasija",
+        "designation": "Co-founder & Chief Product Officer",
+        "bio": "Co-founder leading healthcare data products at Innovaccer.",
+        "public_profile_url": "https://innovaccer.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://innovaccer.com", "evidence_note": "Official Innovaccer leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tata 1mg",
+    "website": "https://www.1mg.com",
+    "description": "Digital pharmacy, diagnostic lab booking, and e-health consultation platform across India.",
+    "industry": "HealthTech",
+    "location": "Gurugram",
+    "product_info": "Medicine delivery logistics, clinical information search, and diagnostic workflows.",
+    "stage": "Growth",
+    "tech_tags": ["Python", "Go", "React", "PostgreSQL", "Elasticsearch", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Data Engineer"],
+    "source_url": "https://www.1mg.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Prashant Tandon",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Tata 1mg; IIT Delhi and Stanford alumnus.",
+        "public_profile_url": "https://www.1mg.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.1mg.com", "evidence_note": "Official 1mg leadership bio."}
+        ]
+      },
+      {
+        "name": "Gaurav Agarwal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO overseeing Tata 1mg's digital healthcare infrastructure.",
+        "public_profile_url": "https://www.1mg.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.1mg.com", "evidence_note": "Official 1mg leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "PharmEasy",
+    "website": "https://pharmeasy.in",
+    "description": "Online pharmacy and healthcare aggregation platform connecting consumers, pharmacies, and labs.",
+    "industry": "HealthTech",
+    "location": "Mumbai",
+    "product_info": "E-pharmacy fulfillment, supply chain software, and digital diagnostics.",
+    "stage": "Growth",
+    "tech_tags": ["Node.js", "Python", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Frontend Engineer"],
+    "source_url": "https://pharmeasy.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Siddharth Shah",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of PharmEasy / API Holdings.",
+        "public_profile_url": "https://pharmeasy.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://pharmeasy.in", "evidence_note": "Official PharmEasy company profile."}
+        ]
+      },
+      {
+        "name": "Dharmil Sheth",
+        "designation": "Co-founder",
+        "bio": "Co-founder driving supply chain and business operations at PharmEasy.",
+        "public_profile_url": "https://pharmeasy.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://pharmeasy.in", "evidence_note": "Official PharmEasy company profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shiprocket",
+    "website": "https://www.shiprocket.in",
+    "description": "E-commerce shipping and post-purchase fulfillment SaaS platform for Indian D2C brands.",
+    "industry": "Logistics",
+    "location": "New Delhi",
+    "product_info": "Courier aggregation APIs, AI courier selection, and automated fulfillment hubs.",
+    "stage": "Series E",
+    "tech_tags": ["PHP", "Python", "Go", "React", "MySQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://www.shiprocket.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Saahil Goel",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Shiprocket enabling logistics tech for D2C merchants.",
+        "public_profile_url": "https://www.shiprocket.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.shiprocket.in", "evidence_note": "Official Shiprocket leadership bio."}
+        ]
+      },
+      {
+        "name": "Vishesh Khurana",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading enterprise partnerships and strategy at Shiprocket.",
+        "public_profile_url": "https://www.shiprocket.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.shiprocket.in", "evidence_note": "Official Shiprocket leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Porter",
+    "website": "https://porter.in",
+    "description": "On-demand intra-city logistics and enterprise freight marketplace across Indian metros.",
+    "industry": "Logistics",
+    "location": "Bengaluru",
+    "product_info": "Real-time driver matching, route pricing, and fleet management APIs.",
+    "stage": "Series E",
+    "tech_tags": ["Go", "Python", "Java", "React", "PostgreSQL", "Kafka", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "ML Engineer"],
+    "source_url": "https://porter.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Pranav Goel",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Porter; IIT Kharagpur alumnus.",
+        "public_profile_url": "https://porter.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://porter.in", "evidence_note": "Official Porter leadership listing."}
+        ]
+      },
+      {
+        "name": "Uttam Digga",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading logistics operations and growth at Porter.",
+        "public_profile_url": "https://porter.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://porter.in", "evidence_note": "Official Porter leadership listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Delhivery",
+    "website": "https://www.delhivery.com",
+    "description": "India's largest integrated logistics and supply-chain automation company.",
+    "industry": "Logistics",
+    "location": "Gurugram",
+    "product_info": "Parcel sortation automation, address intelligence ML, and fulfillment SaaS.",
+    "stage": "Public",
+    "tech_tags": ["Python", "Go", "Java", "React", "PostgreSQL", "AWS", "Kafka"],
+    "target_roles": ["Software Engineer", "Backend Engineer", "Data Engineer", "ML Engineer"],
+    "source_url": "https://www.delhivery.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Sahil Barua",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Delhivery; NIT Surathkal and IIM Bangalore alumnus.",
+        "public_profile_url": "https://www.delhivery.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.delhivery.com", "evidence_note": "Official Delhivery leadership page."}
+        ]
+      },
+      {
+        "name": "Kapil Bharati",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing Delhivery's data science and logistics engineering systems.",
+        "public_profile_url": "https://www.delhivery.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.delhivery.com", "evidence_note": "Official Delhivery leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pixxel",
+    "website": "https://www.pixxel.space",
+    "description": "Space-tech startup building a constellation of hyperspectral earth-imaging satellites.",
+    "industry": "DeepTech",
+    "location": "Bengaluru",
+    "product_info": "High-resolution hyperspectral satellite imagery and Aurora earth observation analytics platform.",
+    "stage": "Series B",
+    "tech_tags": ["Python", "C++", "PyTorch", "React", "PostgreSQL", "Docker"],
+    "target_roles": ["Software Engineer", "ML Engineer", "Embedded Systems Engineer", "Backend Engineer"],
+    "source_url": "https://www.pixxel.space",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Awais Ahmed",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Pixxel; BITS Pilani alumnus building global earth observation tech.",
+        "public_profile_url": "https://www.pixxel.space",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.pixxel.space", "evidence_note": "Official Pixxel leadership page."}
+        ]
+      },
+      {
+        "name": "Kshitij Khandelwal",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO overseeing satellite payload and data processing systems at Pixxel.",
+        "public_profile_url": "https://www.pixxel.space",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.pixxel.space", "evidence_note": "Official Pixxel leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Agnikul Cosmos",
+    "website": "https://agnikul.in",
+    "description": "Private aerospace startup incubated at IIT Madras developing customizable orbital launch vehicles.",
+    "industry": "DeepTech",
+    "location": "Chennai",
+    "product_info": "3D-printed semi-cryogenic rocket engines and Agnibaan orbital launch vehicle.",
+    "stage": "Series B",
+    "tech_tags": ["C++", "Python", "Linux", "SQL", "Embedded C"],
+    "target_roles": ["Flight Software Engineer", "Embedded Systems Engineer", "Simulation Engineer"],
+    "source_url": "https://agnikul.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Srinath Ravichandran",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Agnikul Cosmos, incubated at IIT Madras.",
+        "public_profile_url": "https://agnikul.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://agnikul.in", "evidence_note": "Official Agnikul team page."}
+        ]
+      },
+      {
+        "name": "Moin SPM",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder and COO leading manufacturing and launch operations at Agnikul.",
+        "public_profile_url": "https://agnikul.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://agnikul.in", "evidence_note": "Official Agnikul team page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ather Energy",
+    "website": "https://www.atherenergy.com",
+    "description": "Indian electric two-wheeler manufacturer building connected smart scooters and charging grids.",
+    "industry": "Climate & EV",
+    "location": "Bengaluru",
+    "product_info": "Ather 450/Rizta electric scooters, embedded dashboard OS, and Ather Grid fast charging.",
+    "stage": "Growth",
+    "tech_tags": ["C++", "Python", "Linux", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Embedded Systems Engineer", "Backend Engineer", "Firmware Engineer"],
+    "source_url": "https://www.atherenergy.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Tarun Mehta",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Ather Energy; IIT Madras alumnus.",
+        "public_profile_url": "https://www.atherenergy.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.atherenergy.com", "evidence_note": "Official Ather Energy leadership bio."}
+        ]
+      },
+      {
+        "name": "Swapnil Jain",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing Ather's vehicle electronics and software stack.",
+        "public_profile_url": "https://www.atherenergy.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.atherenergy.com", "evidence_note": "Official Ather Energy leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Euler Motors",
+    "website": "https://www.eulermotors.com",
+    "description": "Commercial electric vehicle OEM designing high-payload EV cargo three-wheelers for logistics.",
+    "industry": "Climate & EV",
+    "location": "New Delhi",
+    "product_info": "HiLoad EV commercial fleet vehicles, battery telemetry, and fleet diagnostics.",
+    "stage": "Series C",
+    "tech_tags": ["C", "C++", "Python", "PostgreSQL", "AWS"],
+    "target_roles": ["Embedded Systems Engineer", "Backend Engineer", "IoT Software Engineer"],
+    "source_url": "https://www.eulermotors.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Saurav Kumar",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Euler Motors building commercial EVs for urban India.",
+        "public_profile_url": "https://www.eulermotors.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.eulermotors.com", "evidence_note": "Official Euler Motors leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Yulu",
+    "website": "https://www.yulu.bike",
+    "description": "Shared electric micro-mobility and battery-as-a-service platform for urban delivery and commuting.",
+    "industry": "Climate & EV",
+    "location": "Bengaluru",
+    "product_info": "IoT-enabled EV fleet, Yuma battery swapping telemetry, and mobile mobility platform.",
+    "stage": "Series B",
+    "tech_tags": ["Go", "Python", "Java", "PostgreSQL", "AWS", "Linux"],
+    "target_roles": ["Backend Engineer", "IoT Engineer", "Software Engineer"],
+    "source_url": "https://www.yulu.bike",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Amit Gupta",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Yulu; previously co-founded InMobi.",
+        "public_profile_url": "https://www.yulu.bike",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.yulu.bike", "evidence_note": "Official Yulu leadership page."}
+        ]
+      },
+      {
+        "name": "Naveen Dachuri",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing IoT vehicle systems and cloud infrastructure at Yulu.",
+        "public_profile_url": "https://www.yulu.bike",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.yulu.bike", "evidence_note": "Official Yulu leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Log9 Materials",
+    "website": "https://www.log9materials.com",
+    "description": "Deep-tech battery and energy storage company developing rapid-charging EV batteries for tropical climates.",
+    "industry": "Climate & EV",
+    "location": "Bengaluru",
+    "product_info": "LTO/LFP battery packs, BMS firmware, and connected battery analytics.",
+    "stage": "Series B",
+    "tech_tags": ["C", "C++", "Python", "SQL", "AWS"],
+    "target_roles": ["Embedded Firmware Engineer", "Data Engineer", "Backend Engineer"],
+    "source_url": "https://www.log9materials.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Dr. Akshay Singhal",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Log9 Materials; IIT Roorkee alumnus.",
+        "public_profile_url": "https://www.log9materials.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.log9materials.com", "evidence_note": "Official Log9 Materials site."}
+        ]
+      },
+      {
+        "name": "Kartik Hajela",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder leading operations and commercialization at Log9 Materials.",
+        "public_profile_url": "https://www.log9materials.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.log9materials.com", "evidence_note": "Official Log9 Materials site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "BluSmart",
+    "website": "https://blu-smart.com",
+    "description": "All-electric ride-hailing mobility platform and EV charging infrastructure operator in India.",
+    "industry": "Climate & EV",
+    "location": "Gurugram",
+    "product_info": "Zero-surge EV cab dispatch, charging hub optimization, and consumer ride-hailing app.",
+    "stage": "Series B",
+    "tech_tags": ["Python", "Node.js", "Go", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://blu-smart.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Anmol Singh Jaggi",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO building zero-emission urban ride-hailing at BluSmart.",
+        "public_profile_url": "https://blu-smart.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://blu-smart.com", "evidence_note": "Official BluSmart site."}
+        ]
+      },
+      {
+        "name": "Punit K. Goyal",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading clean mobility fleet expansion at BluSmart.",
+        "public_profile_url": "https://blu-smart.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://blu-smart.com", "evidence_note": "Official BluSmart site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DeHaat",
+    "website": "https://agrevolution.in",
+    "description": "Full-stack agri-tech platform providing AI advisory, farm inputs, and market linkage to Indian farmers.",
+    "industry": "AgriTech",
+    "location": "Gurugram",
+    "product_info": "Micro-entrepreneur app, crop advisory ML, and agri-supply chain ERP.",
+    "stage": "Series E",
+    "tech_tags": ["Python", "Django", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Data Engineer"],
+    "source_url": "https://agrevolution.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Shashank Kumar",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of DeHaat; IIT Delhi alumnus.",
+        "public_profile_url": "https://agrevolution.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://agrevolution.in", "evidence_note": "Official DeHaat leadership page."}
+        ]
+      },
+      {
+        "name": "Amrendra Singh",
+        "designation": "Co-founder",
+        "bio": "Co-founder overseeing agricultural supply chain and operations at DeHaat.",
+        "public_profile_url": "https://agrevolution.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://agrevolution.in", "evidence_note": "Official DeHaat leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ninjacart",
+    "website": "https://ninjacart.com",
+    "description": "B2B fresh produce supply-chain platform connecting farmers and agri-traders directly to retailers.",
+    "industry": "AgriTech",
+    "location": "Bengaluru",
+    "product_info": "Agri-supply chain marketplace, demand forecasting, and cold-chain routing.",
+    "stage": "Series D",
+    "tech_tags": ["Java", "Python", "React", "PostgreSQL", "Kafka", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://ninjacart.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Thirukumaran Nagarajan",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Ninjacart transforming fresh produce logistics in India.",
+        "public_profile_url": "https://ninjacart.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://ninjacart.com", "evidence_note": "Official Ninjacart leadership bio."}
+        ]
+      },
+      {
+        "name": "Kartheeswaran K.K.",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder leading supply chain execution and agri-fintech at Ninjacart.",
+        "public_profile_url": "https://ninjacart.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://ninjacart.com", "evidence_note": "Official Ninjacart leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Scaler",
+    "website": "https://www.scaler.com",
+    "description": "Tech upskilling and computer science education platform for software engineers and students.",
+    "industry": "EdTech",
+    "location": "Bengaluru",
+    "product_info": "Interactive coding judge, live mentorship platform, and Scaler School of Technology.",
+    "stage": "Series B",
+    "tech_tags": ["Ruby", "Python", "React", "TypeScript", "PostgreSQL", "Docker", "AWS"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Software Engineer"],
+    "source_url": "https://www.scaler.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Anshuman Singh",
+        "designation": "Co-founder",
+        "bio": "Co-founder of Scaler and InterviewBit; formerly built Facebook Messenger teams.",
+        "public_profile_url": "https://www.scaler.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.scaler.com", "evidence_note": "Official Scaler leadership listing."}
+        ]
+      },
+      {
+        "name": "Abhimanyu Saxena",
+        "designation": "Co-founder",
+        "bio": "Co-founder of Scaler and InterviewBit; IIIT Hyderabad alumnus.",
+        "public_profile_url": "https://www.scaler.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.scaler.com", "evidence_note": "Official Scaler leadership listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "PhysicsWallah",
+    "website": "https://www.pw.live",
+    "description": "Affordable Indian edtech platform delivering live and recorded test-prep and skilling courses.",
+    "industry": "EdTech",
+    "location": "Noida",
+    "product_info": "High-concurrency video streaming, test engine, and doubt-solving AI.",
+    "stage": "Series B",
+    "tech_tags": ["Node.js", "Python", "React", "Next.js", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Frontend Engineer"],
+    "source_url": "https://www.pw.live",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Alakh Pandey",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of PhysicsWallah, scaling accessible STEM education across India.",
+        "public_profile_url": "https://www.pw.live",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.pw.live", "evidence_note": "Official PhysicsWallah leadership page."}
+        ]
+      },
+      {
+        "name": "Prateek Maheshwari",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading technology, product, and strategy at PhysicsWallah; IIT BHU alumnus.",
+        "public_profile_url": "https://www.pw.live",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.pw.live", "evidence_note": "Official PhysicsWallah leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Urban Company",
+    "website": "https://www.urbancompany.com",
+    "description": "Full-stack tech-enabled home services marketplace operating across India and UAE.",
+    "industry": "Consumer",
+    "location": "Gurugram",
+    "product_info": "Dispatch optimization, partner training platform, and consumer booking marketplace.",
+    "stage": "Growth",
+    "tech_tags": ["Node.js", "Python", "TypeScript", "React", "MySQL", "Kafka", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Frontend Engineer"],
+    "source_url": "https://www.urbancompany.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhiraj Singh Bhal",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Urban Company; IIT Kanpur and IIM Ahmedabad alumnus.",
+        "public_profile_url": "https://www.urbancompany.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.urbancompany.com", "evidence_note": "Official Urban Company leadership page."}
+        ]
+      },
+      {
+        "name": "Raghav Chandra",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing engineering and AI matching systems at Urban Company.",
+        "public_profile_url": "https://www.urbancompany.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.urbancompany.com", "evidence_note": "Official Urban Company leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rapido",
+    "website": "https://www.rapido.bike",
+    "description": "India's largest bike-taxi, auto, and cab ride-sharing mobility platform.",
+    "industry": "Mobility",
+    "location": "Bengaluru",
+    "product_info": "Real-time geospatial matching, dynamic pricing, and driver-partner app.",
+    "stage": "Series E",
+    "tech_tags": ["Go", "Python", "Java", "PostgreSQL", "Kafka", "Kubernetes"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://www.rapido.bike",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Aravind Sanka",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Rapido; IIT Bhubaneswar alumnus.",
+        "public_profile_url": "https://www.rapido.bike",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.rapido.bike", "evidence_note": "Official Rapido leadership page."}
+        ]
+      },
+      {
+        "name": "Pavan Guntupalli",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading platform technology and growth at Rapido.",
+        "public_profile_url": "https://www.rapido.bike",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.rapido.bike", "evidence_note": "Official Rapido leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cult.fit",
+    "website": "https://www.cult.fit",
+    "description": "Integrated health, fitness, and wellness platform combining studios, workouts, and nutrition.",
+    "industry": "HealthTech",
+    "location": "Bengaluru",
+    "product_info": "Fitness class booking, connected workout equipment, and digital health tracking.",
+    "stage": "Growth",
+    "tech_tags": ["Python", "Java", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.cult.fit",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Mukesh Bansal",
+        "designation": "Co-founder",
+        "bio": "Co-founder of Cult.fit and Myntra.",
+        "public_profile_url": "https://www.cult.fit",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.cult.fit", "evidence_note": "Official Cult.fit site."}
+        ]
+      },
+      {
+        "name": "Ankit Nagori",
+        "designation": "Co-founder",
+        "bio": "Co-founder of Cult.fit and Curefoods; IIT Guwahati alumnus.",
+        "public_profile_url": "https://www.cult.fit",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.cult.fit", "evidence_note": "Official Cult.fit site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Licious",
+    "website": "https://www.licious.in",
+    "description": "D2C fresh meat and seafood brand operating an end-to-end tech-enabled cold supply chain.",
+    "industry": "Consumer",
+    "location": "Bengaluru",
+    "product_info": "Cold-chain IoT monitoring, demand prediction, and direct-to-consumer fulfillment.",
+    "stage": "Growth",
+    "tech_tags": ["Python", "Java", "React", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Data Engineer"],
+    "source_url": "https://www.licious.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhay Hanjura",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading brand and supply chain strategy at Licious.",
+        "public_profile_url": "https://www.licious.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.licious.in", "evidence_note": "Official Licious leadership page."}
+        ]
+      },
+      {
+        "name": "Vivek Gupta",
+        "designation": "Co-founder",
+        "bio": "Co-founder directing operations and technology investments at Licious.",
+        "public_profile_url": "https://www.licious.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.licious.in", "evidence_note": "Official Licious leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zoho",
+    "website": "https://www.zoho.com",
+    "description": "Bootstrapped global enterprise SaaS suite of 55+ business, CRM, finance, and collaboration apps built in India.",
+    "industry": "SaaS",
+    "location": "Chennai",
+    "product_info": "Zoho CRM, Zoho Books, Zoho Desk, and proprietary cloud infrastructure.",
+    "stage": "Bootstrapped",
+    "tech_tags": ["Java", "C", "C++", "Python", "PostgreSQL", "Linux"],
+    "target_roles": ["Software Engineer", "Systems Engineer", "Backend Engineer"],
+    "source_url": "https://www.zoho.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Sridhar Vembu",
+        "designation": "Co-founder & Chief Scientist",
+        "bio": "Co-founder of Zoho Corporation; IIT Madras alumnus championing rural R&D in India.",
+        "public_profile_url": "https://www.zoho.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.zoho.com", "evidence_note": "Official Zoho leadership bio."}
+        ]
+      },
+      {
+        "name": "Tony Thomas",
+        "designation": "Co-founder",
+        "bio": "Co-founder of Zoho Corporation.",
+        "public_profile_url": "https://www.zoho.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.zoho.com", "evidence_note": "Official Zoho company history."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Eko India Financial Services",
+    "website": "https://eko.in",
+    "description": "Financial inclusion and assisted fintech network powering cash-in/cash-out and micro-payments.",
+    "industry": "Fintech",
+    "location": "Gurugram",
+    "product_info": "AePS, domestic money transfer, and retail merchant APIs.",
+    "stage": "Series B",
+    "tech_tags": ["Java", "Python", "React", "MySQL", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Software Engineer", "Full-Stack Engineer"],
+    "source_url": "https://eko.in",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Abhishek Sinha",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Eko building financial services for India's next billion.",
+        "public_profile_url": "https://eko.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://eko.in", "evidence_note": "Official Eko leadership listing."}
+        ]
+      },
+      {
+        "name": "Abhinav Sinha",
+        "designation": "Co-founder & COO",
+        "bio": "Co-founder overseeing operations and agent network growth at Eko.",
+        "public_profile_url": "https://eko.in",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://eko.in", "evidence_note": "Official Eko leadership listing."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Karbon Card",
+    "website": "https://karboncard.com",
+    "description": "Corporate credit cards, expense management, and FX payout platform for Indian startups.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Corporate cards without personal guarantees, SaaS spend controls, and automated accounting.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "Node.js", "React", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://karboncard.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Pei-fu Hsieh",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Karbon Card building startup corporate banking.",
+        "public_profile_url": "https://karboncard.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://karboncard.com", "evidence_note": "Official Karbon Card leadership page."}
+        ]
+      },
+      {
+        "name": "Amit Jangir",
+        "designation": "Co-founder",
+        "bio": "Co-founder directing technology and risk systems at Karbon Card.",
+        "public_profile_url": "https://karboncard.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://karboncard.com", "evidence_note": "Official Karbon Card leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Clueso",
+    "website": "https://www.clueso.io",
+    "description": "AI SaaS platform turning screen recordings into studio-grade product videos and step-by-step docs.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Automated voiceovers, cursor zoom, script rewriting, and documentation export.",
+    "stage": "Seed",
+    "tech_tags": ["TypeScript", "React", "Next.js", "Python", "FastAPI", "PostgreSQL"],
+    "target_roles": ["Full-Stack Engineer", "AI Engineer", "Frontend Engineer"],
+    "source_url": "https://www.ycombinator.com/companies/clueso",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Akash Anand",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO at Clueso (YC W23); IIT Madras alumnus.",
+        "public_profile_url": "https://www.ycombinator.com/companies/clueso",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/clueso", "evidence_note": "YC portfolio profile."}
+        ]
+      },
+      {
+        "name": "Prajwal Prakash",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading video and AI processing at Clueso.",
+        "public_profile_url": "https://www.ycombinator.com/companies/clueso",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "accelerator_directory", "source_url": "https://www.ycombinator.com/companies/clueso", "evidence_note": "YC portfolio profile."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "BrightChamps",
+    "website": "https://www.brightchamps.com",
+    "description": "Global live-learning platform for coding, AI, and financial literacy for K-12 students.",
+    "industry": "EdTech",
+    "location": "Mumbai",
+    "product_info": "Interactive coding curriculum, live 1:1 classes, and assessment platform.",
+    "stage": "Series A",
+    "tech_tags": ["Node.js", "React", "Python", "PostgreSQL", "AWS"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Frontend Engineer"],
+    "source_url": "https://www.brightchamps.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ravi Bhushan",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of BrightChamps; IIT Varanasi alumnus.",
+        "public_profile_url": "https://www.brightchamps.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.brightchamps.com", "evidence_note": "Official BrightChamps site."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bounce Infinity",
+    "website": "https://bounceinfinity.com",
+    "description": "Electric scooter manufacturer with swappable battery infrastructure across Indian cities.",
+    "industry": "Climate & EV",
+    "location": "Bengaluru",
+    "product_info": "Bounce Infinity E1 EV scooters, battery swapping kiosks, and IoT fleet telemetry.",
+    "stage": "Series D",
+    "tech_tags": ["Python", "Go", "C++", "PostgreSQL", "AWS"],
+    "target_roles": ["Embedded Systems Engineer", "Backend Engineer", "IoT Engineer"],
+    "source_url": "https://bounceinfinity.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Vivekananda Hallekere",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Bounce Infinity driving affordable EV adoption.",
+        "public_profile_url": "https://bounceinfinity.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://bounceinfinity.com", "evidence_note": "Official Bounce Infinity leadership page."}
+        ]
+      },
+      {
+        "name": "Varun Agni",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing EV electronics and telemetry platforms at Bounce.",
+        "public_profile_url": "https://bounceinfinity.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://bounceinfinity.com", "evidence_note": "Official Bounce Infinity leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Atomicwork",
+    "website": "https://www.atomicwork.com",
+    "description": "Modern AI-native enterprise IT service management (ITSM) and employee support platform.",
+    "industry": "SaaS",
+    "location": "Bengaluru",
+    "product_info": "Conversational IT/HR service desk embedded in Slack and Microsoft Teams with workflow automation.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "TypeScript", "React", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "AI Engineer"],
+    "source_url": "https://www.atomicwork.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Vijay Rayapati",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Atomicwork; previously founded Minjar (acquired by Nutanix).",
+        "public_profile_url": "https://www.atomicwork.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.atomicwork.com", "evidence_note": "Official Atomicwork leadership page."}
+        ]
+      },
+      {
+        "name": "Kiran Darisi",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO at Atomicwork; earlier co-founded Freshworks.",
+        "public_profile_url": "https://www.atomicwork.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.atomicwork.com", "evidence_note": "Official Atomicwork leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rocketlane",
+    "website": "https://www.rocketlane.com",
+    "description": "Purpose-built customer onboarding and professional services automation (PSA) SaaS platform.",
+    "industry": "SaaS",
+    "location": "Chennai",
+    "product_info": "Collaborative onboarding portals, project templates, and PSA time/resource tracking.",
+    "stage": "Series B",
+    "tech_tags": ["Java", "React", "TypeScript", "PostgreSQL", "AWS", "REST APIs"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "Frontend Engineer"],
+    "source_url": "https://www.rocketlane.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Srikrishnan Ganesan",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Rocketlane; previously co-founded Konotor (acquired by Freshworks).",
+        "public_profile_url": "https://www.rocketlane.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.rocketlane.com", "evidence_note": "Official Rocketlane leadership page."}
+        ]
+      },
+      {
+        "name": "Vignesh Girishankar",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading engineering and product at Rocketlane.",
+        "public_profile_url": "https://www.rocketlane.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.rocketlane.com", "evidence_note": "Official Rocketlane leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SuperOps",
+    "website": "https://superops.com",
+    "description": "AI-powered unified PSA and remote monitoring & management (RMM) SaaS for MSPs and IT teams.",
+    "industry": "SaaS",
+    "location": "Chennai",
+    "product_info": "Endpoint telemetry, automated ticketing, and IT asset management platform.",
+    "stage": "Series B",
+    "tech_tags": ["Python", "Go", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "AI Engineer"],
+    "source_url": "https://superops.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Arvind Parthiban",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of SuperOps; previously founded Zarget (acquired by Freshworks).",
+        "public_profile_url": "https://superops.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://superops.com", "evidence_note": "Official SuperOps leadership page."}
+        ]
+      },
+      {
+        "name": "Jayakumar Karumbasalam",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing RMM/PSA architecture at SuperOps.",
+        "public_profile_url": "https://superops.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://superops.com", "evidence_note": "Official SuperOps leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Murf AI",
+    "website": "https://murf.ai",
+    "description": "Generative AI voice studio enabling natural studio-quality voiceovers and dubbing via web and API.",
+    "industry": "AI",
+    "location": "Bengaluru",
+    "product_info": "Text-to-speech neural synthesis, voice cloning, and developer voice APIs.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "PyTorch", "React", "TypeScript", "FastAPI", "AWS"],
+    "target_roles": ["ML Engineer", "Backend Engineer", "Full-Stack Engineer"],
+    "source_url": "https://murf.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ankur Edkie",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Murf AI; IIT Kharagpur alumnus.",
+        "public_profile_url": "https://murf.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://murf.ai", "evidence_note": "Official Murf AI leadership page."}
+        ]
+      },
+      {
+        "name": "Sneha Roy",
+        "designation": "Co-founder",
+        "bio": "Co-founder leading product strategy and growth at Murf AI.",
+        "public_profile_url": "https://murf.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://murf.ai", "evidence_note": "Official Murf AI leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Facilio",
+    "website": "https://facilio.com",
+    "description": "AI-driven connected buildings and property operations SaaS platform for commercial real estate.",
+    "industry": "SaaS",
+    "location": "Chennai",
+    "product_info": "IoT building telemetry, energy optimization, and automated maintenance workflows.",
+    "stage": "Series B",
+    "tech_tags": ["Java", "Python", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Data Engineer"],
+    "source_url": "https://facilio.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Prabhu Ramachandran",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Facilio building connected real-estate operations software.",
+        "public_profile_url": "https://facilio.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://facilio.com", "evidence_note": "Official Facilio leadership page."}
+        ]
+      },
+      {
+        "name": "Rajavel Subramanian",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO directing IoT and cloud architecture at Facilio.",
+        "public_profile_url": "https://facilio.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://facilio.com", "evidence_note": "Official Facilio leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kovai.co",
+    "website": "https://www.kovai.co",
+    "description": "Bootstrapped multi-product enterprise B2B SaaS company building Document360 and BizTalk360.",
+    "industry": "SaaS",
+    "location": "Coimbatore",
+    "product_info": "AI-powered knowledge base SaaS (Document360) and Azure/BizTalk monitoring tools.",
+    "stage": "Bootstrapped",
+    "tech_tags": ["C#", ".NET", "React", "TypeScript", "Python", "Azure"],
+    "target_roles": ["Full-Stack Engineer", "Backend Engineer", "AI Engineer"],
+    "source_url": "https://www.kovai.co",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Saravana Kumar",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Kovai.co building global SaaS products from Coimbatore.",
+        "public_profile_url": "https://www.kovai.co",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.kovai.co", "evidence_note": "Official Kovai.co leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zolve",
+    "website": "https://www.zolve.com",
+    "description": "Cross-border neobank empowering global citizens and Indian students with US banking and credit access.",
+    "industry": "Fintech",
+    "location": "Bengaluru",
+    "product_info": "Cross-border bank accounts, credit cards without SSN history, and remittance workflows.",
+    "stage": "Series A",
+    "tech_tags": ["Python", "Go", "React", "TypeScript", "PostgreSQL", "AWS"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
+    "source_url": "https://www.zolve.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Raghunandan G",
+        "designation": "Founder & CEO",
+        "bio": "Founder and CEO of Zolve; previously co-founded TaxiForSure.",
+        "public_profile_url": "https://www.zolve.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://www.zolve.com", "evidence_note": "Official Zolve founder bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DevRev",
+    "website": "https://devrev.ai",
+    "description": "AI-native SaaS platform connecting customer support, product management, and software engineering.",
+    "industry": "DevTools",
+    "location": "Bengaluru",
+    "product_info": "Knowledge graph uniting customer issues, tickets, and code releases with agentic search.",
+    "stage": "Series A",
+    "tech_tags": ["Go", "Python", "React", "TypeScript", "Kubernetes", "PostgreSQL"],
+    "target_roles": ["Backend Engineer", "Full-Stack Engineer", "AI Engineer", "Systems Engineer"],
+    "source_url": "https://devrev.ai",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Dheeraj Pandey",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of DevRev; IIT Kanpur alumnus and previously co-founded Nutanix.",
+        "public_profile_url": "https://devrev.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://devrev.ai", "evidence_note": "Official DevRev leadership page."}
+        ]
+      },
+      {
+        "name": "Manoj Agarwal",
+        "designation": "Co-founder",
+        "bio": "Co-founder directing engineering and architecture at DevRev.",
+        "public_profile_url": "https://devrev.ai",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://devrev.ai", "evidence_note": "Official DevRev leadership page."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ShareChat",
+    "website": "https://sharechat.com",
+    "description": "India's largest multilingual social media and short-video platform (Moj).",
+    "industry": "Consumer",
+    "location": "Bengaluru",
+    "product_info": "Vernacular content recommendation feeds, creator monetization, and live streaming.",
+    "stage": "Growth",
+    "tech_tags": ["Go", "Python", "Java", "C++", "Kubernetes", "GCP", "PyTorch"],
+    "target_roles": ["Backend Engineer", "ML Engineer", "Systems Engineer"],
+    "source_url": "https://sharechat.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Ankush Sachdeva",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of ShareChat; IIT Kanpur alumnus.",
+        "public_profile_url": "https://sharechat.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://sharechat.com", "evidence_note": "Official ShareChat leadership bio."}
+        ]
+      },
+      {
+        "name": "Bhanu Pratap Singh",
+        "designation": "Co-founder",
+        "bio": "Co-founder and founding CTO of ShareChat; IIT Kanpur alumnus.",
+        "public_profile_url": "https://sharechat.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://sharechat.com", "evidence_note": "Official ShareChat leadership bio."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pocket FM",
+    "website": "https://pocketfm.com",
+    "description": "Global audio series and entertainment platform founded in India with AI-assisted storytelling.",
+    "industry": "Consumer",
+    "location": "Bengaluru",
+    "product_info": "Personalized serialized audio streaming, creator studio, and multilingual dubbing pipelines.",
+    "stage": "Series D",
+    "tech_tags": ["Python", "Go", "React", "PostgreSQL", "AWS", "PyTorch"],
+    "target_roles": ["Backend Engineer", "ML Engineer", "Data Engineer"],
+    "source_url": "https://pocketfm.com",
+    "verified_at": "2026-12-07T00:00:00Z",
+    "founders": [
+      {
+        "name": "Rohan Nayak",
+        "designation": "Co-founder & CEO",
+        "bio": "Co-founder and CEO of Pocket FM; IIT Kharagpur alumnus.",
+        "public_profile_url": "https://pocketfm.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://pocketfm.com", "evidence_note": "Official Pocket FM site."}
+        ]
+      },
+      {
+        "name": "Prateek Dixit",
+        "designation": "Co-founder & CTO",
+        "bio": "Co-founder and CTO leading engineering and audio AI at Pocket FM.",
+        "public_profile_url": "https://pocketfm.com",
+        "public_email": null,
+        "email_source": null,
+        "email_verification_status": "unavailable",
+        "sources": [
+          {"source_type": "official_website", "source_url": "https://pocketfm.com", "evidence_note": "Official Pocket FM site."}
+        ]
+      }
+    ]
+  }
+]
