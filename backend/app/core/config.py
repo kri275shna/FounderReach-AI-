@@ -42,6 +42,15 @@ class Settings(BaseSettings):
     SMTP_FROM_EMAIL: str = "noreply@founderreach.local"
     SMTP_USE_TLS: bool = True
 
+    @field_validator("DATABASE_URL")
+    @classmethod
+    def use_psycopg_driver(cls, value: str) -> str:
+        """Map provider-style postgres URLs to the installed psycopg v3 driver."""
+        for prefix in ("postgres://", "postgresql://"):
+            if value.startswith(prefix):
+                return "postgresql+psycopg://" + value[len(prefix):]
+        return value
+
     @field_validator("JWT_SECRET_KEY")
     @classmethod
     def validate_secret_key(cls, value: str, info) -> str:
