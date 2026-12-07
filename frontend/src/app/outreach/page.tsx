@@ -34,6 +34,7 @@ export default function OutreachPage() {
 
   const [items, setItems] = useState<OutreachSummary[]>([]);
   const [selectedDetail, setSelectedDetail] = useState<OutreachDetail | null>(null);
+  const hasAutoSelected = React.useRef(false);
   const [editStatus, setEditStatus] = useState<OutreachStatus>("Draft");
   const [editNotes, setEditNotes] = useState("");
   const [editFollowUp, setEditFollowUp] = useState("");
@@ -53,7 +54,8 @@ export default function OutreachPage() {
         due_only: dueOnly,
       });
       setItems(res.items);
-      if (res.items.length > 0 && !selectedDetail) {
+      if (res.items.length > 0 && !hasAutoSelected.current) {
+        hasAutoSelected.current = true;
         const detail = await api.getOutreachDetail(res.items[0].id);
         setSelectedDetail(detail);
         setEditStatus(detail.outreach.status);
@@ -65,7 +67,7 @@ export default function OutreachPage() {
     } finally {
       setLoading(false);
     }
-  }, [q, statusFilter, dueOnly, selectedDetail]);
+  }, [q, statusFilter, dueOnly]);
 
   useEffect(() => {
     fetchOutreach();

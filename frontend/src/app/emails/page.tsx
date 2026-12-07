@@ -47,13 +47,41 @@ function EmailStudioInner() {
     setLoading(true);
     try {
       const [founderRes, draftRes] = await Promise.all([
-        api.listFounders({ page_size: 50 }),
+        api.listFounders({ page_size: 100 }),
         api.listEmails(),
       ]);
-      setFounders(founderRes.items);
+      let founderList = founderRes.items;
+      if (initialFounderId && !founderList.some((f) => f.id === initialFounderId)) {
+        try {
+          const detail = await api.getFounder(initialFounderId);
+          founderList = [
+            {
+              id: detail.id,
+              startup_id: detail.startup.id,
+              startup_name: detail.startup.name,
+              startup_industry: detail.startup.industry,
+              startup_location: detail.startup.location,
+              startup_stage: detail.startup.stage,
+              name: detail.name,
+              designation: detail.designation,
+              bio: detail.bio,
+              public_profile_url: detail.public_profile_url,
+              public_email: detail.public_email,
+              email_verification_status: detail.email_verification_status,
+              last_verified_at: detail.last_verified_at,
+              match_score: detail.match?.overall_score ?? null,
+              is_saved: detail.is_saved,
+            },
+            ...founderList,
+          ];
+        } catch {
+          // ignore if invalid founderId
+        }
+      }
+      setFounders(founderList);
       setDrafts(draftRes.items);
 
-      const preferredId = initialFounderId || founderRes.items[0]?.id || "";
+      const preferredId = initialFounderId || founderList[0]?.id || "";
       setSelectedFounderId((prev) => prev || preferredId);
 
       if (initialFounderId) {

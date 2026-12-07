@@ -43,6 +43,8 @@ uploads/
 !tests/fixtures/**/*
 
 # Logs & OS
+*.db
+*.sqlite*
 *.log
 .DS_Store
 Thumbs.db

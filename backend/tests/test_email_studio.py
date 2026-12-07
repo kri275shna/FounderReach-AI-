@@ -131,3 +131,59 @@ def test_ollama_placeholder_output_rejected_and_cross_user_blocked(
     draft_id = gen.json()["id"]
     assert client.get(f"/api/v1/emails/{draft_id}", headers=headers_b).status_code == 404
     assert client.post(f"/api/v1/emails/{draft_id}/approve", headers=headers_b).status_code == 404
+
+
+def test_smtp_test_send_delivers_only_to_logged_in_user(
+    client: TestClient, db_session: Session, monkeypatch
+) -> None:
+    seed_curated_startups(db_session)
+    headers = register_and_get_headers(client, email="selfonly@example.com")
+    _approve_profile(client, headers)
+
+    founder_id = client.get("/api/v1/founders?q=Pranay", headers=headers).json()["items"][0]["id"]
+    draft_id = client.post(
+        "/api/v1/emails/generate",
+        json={"founder_id": founder_id},
+        headers=headers,
+    ).json()["id"]
+
+    sent_messages = []
+
+    class _FakeSMTP:
+        def __init__(self, host, port, timeout=10):
+            self.host = host
+            self.port = port
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def starttls(self):
+            pass
+
+        def login(self, user, pwd):
+            pass
+
+        def send_message(self, msg):
+            sent_messages.append(msg)
+
+    class _MockSettings:
+        SMTP_ENABLED = True
+        SMTP_HOST = "smtp.mock.local"
+        SMTP_PORT = 587
+        SMTP_USE_TLS = True
+        SMTP_USERNAME = "u"
+        SMTP_PASSWORD = "p"
+        SMTP_FROM_EMAIL = "noreply@founderreach.local"
+
+    monkeypatch.setattr("app.services.email_service.get_settings", lambda: _MockSettings())
+    monkeypatch.setattr("app.services.email_service.smtplib.SMTP", _FakeSMTP)
+
+    res = client.post(f"/api/v1/emails/{draft_id}/test-send", headers=headers)
+    assert res.status_code == 200
+    assert res.json()["delivery_mode"] == "smtp"
+    assert res.json()["delivered_to"] == "selfonly@example.com"
+    assert len(sent_messages) == 1
+    assert sent_messages[0]["To"] == "selfonly@example.com"

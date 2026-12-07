@@ -18,6 +18,7 @@ export default function OnboardingPage() {
   const router = useRouter();
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [draft, setDraft] = useState<ProfileDraftState | null>(null);
+  const [formVersion, setFormVersion] = useState(0);
   const [uploading, setUploading] = useState(false);
   const [computing, setComputing] = useState(false);
   const [warnings, setWarnings] = useState<string[]>([]);
@@ -64,6 +65,7 @@ export default function OnboardingPage() {
           url: p.url || "",
         })),
       }));
+      setFormVersion((v) => v + 1);
     } catch (err) {
       setError(err instanceof ApiError ? err.message : "Resume extraction failed.");
     } finally {
@@ -167,11 +169,10 @@ export default function OnboardingPage() {
           <Skeleton className="h-64 w-full" />
         ) : (
           <ProfileEditorForm
-            key={JSON.stringify(draft.skillsText + draft.full_name + draft.projects.length)}
+            key={formVersion}
             initialDraft={draft}
             onSaved={(saved) => {
               setProfile(saved);
-              setDraft(profileToDraft(saved));
             }}
           />
         )}
