@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.core.config import get_settings
-from app.routers import auth, founders, health, matches, profile, resumes, startups
+from app.routers import auth, emails, founders, health, matches, profile, resumes, startups
 
 logger = logging.getLogger("founderreach")
 
@@ -48,6 +48,7 @@ def create_app() -> FastAPI:
     app.include_router(matches.router, prefix=settings.API_V1_PREFIX)
     app.include_router(startups.router, prefix=settings.API_V1_PREFIX)
     app.include_router(founders.router, prefix=settings.API_V1_PREFIX)
+    app.include_router(emails.router, prefix=settings.API_V1_PREFIX)
 
     return app
 
